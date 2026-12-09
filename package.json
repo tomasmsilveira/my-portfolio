@@ -1,0 +1,10 @@
+{
+  "name": "tomas-portfolio",
+  "version": "1.0.0",
+  "description": "Personal Portfolio of Tomás Silveira",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}

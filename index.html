@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tomás Silveira | Engineering Workspace</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+        <div class="brand">TS.</div>
+        <div class="controls">
+            <button class="icon-btn" id="theme-toggle" title="Toggle E-Ink Invert">INVERT</button>
+            <button class="icon-btn" id="cmdk-toggle" title="Command Palette">CMD+K</button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="container hero-content">
+            <div class="mono accent-text" style="margin-bottom: 1rem;">[ ENGINEERING_WORKSPACE ]</div>
+            <h1>Tomás Silveira</h1>
+            <p class="hero-desc">Electrical & Computer Engineering. Specializing in high-power EV infrastructure, industrial SCADA systems, and full-stack AI integrations.</p>
+            <div class="skills-container" id="skill-matrix">
+                <!-- Populated via script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION SPEC SHEET -->
+    <section id="experience" class="container">
+        <h2>Experience & Education</h2>
+        <div class="spec-sheet">
+            <div class="spec-list" id="spec-list">
+                <!-- Populated via script.js -->
+            </div>
+            <div class="spec-details" id="spec-details">
+                <!-- Populated via script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT MATRIX -->
+    <section id="projects" class="container">
+        <h2>Project Matrix</h2>
+        <div class="filters" id="project-filters">
+            <!-- Populated via script.js -->
+        </div>
+        <div class="project-grid" id="project-grid">
+            <!-- Populated via script.js -->
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="container" style="padding: 4rem 2rem 6rem; border-top: 1px solid var(--border); text-align: center;">
+        <h3 style="margin-bottom: 1.5rem;">Direct Ping</h3>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <button class="primary-btn" id="copy-email-btn">Copy Email Address</button>
+            <a href="https://www.linkedin.com/in/tom%C3%A1s-silveira-50a9a732a/" target="_blank" rel="noopener noreferrer" class="secondary-btn">Connect on LinkedIn</a>
+        </div>
+    </footer>
+
+    <!-- DRAWER OVERLAY & PANEL -->
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+    <div class="drawer" id="drawer">
+        <div class="drawer-header">
+            <div>
+                <div class="mono accent-text" id="drawer-meta" style="margin-bottom: 0.5rem;">META</div>
+                <h2 id="drawer-title" style="margin:0;">Project Title</h2>
+            </div>
+            <button class="drawer-close" id="drawer-close">&times;</button>
+        </div>
+        <div class="drawer-content" id="drawer-content">
+            <!-- Populated via script.js -->
+        </div>
+    </div>
+
+    <!-- COMMAND PALETTE (CMD+K) -->
+    <div class="drawer-overlay" id="cmdk-overlay" style="z-index: 1999;"></div>
+    <div id="cmdk">
+        <input type="text" class="cmdk-input" id="cmdk-input" placeholder="Type a command or search..." autocomplete="off">
+        <ul class="cmdk-list" id="cmdk-list">
+            <!-- Populated via script.js -->
+        </ul>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
